@@ -529,6 +529,21 @@
       "link": "https://ske48.co.jp/schedule/detail/60748"
     },
     {
+      "performanceId": "P2612_111",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡1+1+1は3じゃないよ！」",
+      "date": "2026-12-05",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_74",
+        "member_75",
+        "member_79"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60878"
+    },
+    {
       "performanceId": "P2612_39",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
