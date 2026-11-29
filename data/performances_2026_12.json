@@ -634,6 +634,19 @@
       }
     },
     {
+      "performanceId": "P2612_112",
+      "category": "メディア",
+      "title": "佐賀競馬公式YouTube「てっちゃんのSAGAリベンジャーズ」",
+      "date": "2026-12-05",
+      "time": "17:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60918"
+    },
+    {
       "performanceId": "P2612_27",
       "category": "メディア",
       "title": "Pococha「18周年振り返りアフタートーク」",
@@ -1449,6 +1462,19 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2612_113",
+      "category": "メディア",
+      "title": "佐賀競馬公式YouTube「てっちゃんのSAGAリベンジャーズ」現地配信",
+      "date": "2026-12-13",
+      "time": "17:00",
+      "venue": "佐賀競馬場2階 配信スタジオ",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60919"
     },
     {
       "performanceId": "P2612_98",
