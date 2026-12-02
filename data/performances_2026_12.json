@@ -121,6 +121,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60606"
     },
     {
+      "performanceId": "P2612_115",
+      "category": "メディア",
+      "title": "「週刊SPA!」",
+      "date": "2026-12-02",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_109"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60947"
+    },
+    {
       "performanceId": "P2612_69",
       "category": "公演",
       "title": "チームS「ずっと君を探している」公演 原優寧生誕祭＜18:30開演＞",
@@ -345,6 +358,21 @@
       "link": "https://ske48.co.jp/schedule/detail/60608"
     },
     {
+      "performanceId": "P2612_116",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48 なるべくしゃべりたい」",
+      "date": "2026-12-03",
+      "time": "23:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48",
+        "member_94",
+        "member_97"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60946"
+    },
+    {
       "performanceId": "P2612_82",
       "category": "イベント",
       "title": "笠松競馬場 『レジェンドハンター記念』開催日イベント",
@@ -356,6 +384,22 @@
         "member_26"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60848"
+    },
+    {
+      "performanceId": "P2612_118",
+      "category": "メディア",
+      "title": "ZIP-FM「FAIR NEXT INNOVATION  ICONIC MOMENTS」",
+      "date": "2026-12-04",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5",
+        "member_64",
+        "member_85",
+        "member_86"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60931"
     },
     {
       "performanceId": "P2612_106",
@@ -503,6 +547,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60609"
     },
     {
+      "performanceId": "P2612_117",
+      "category": "メディア",
+      "title": "関西テレビ「ミルクボーイ内海の本命ラジオ」",
+      "date": "2026-12-04",
+      "time": "22:52",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60928"
+    },
+    {
       "performanceId": "P2612_37",
       "category": "メディア",
       "title": "「東京スポーツ」発売",
@@ -544,6 +601,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60878"
     },
     {
+      "performanceId": "P2612_119",
+      "category": "メディア",
+      "title": "中日こどもウイークリー　コラム「親の時間　子の時間」",
+      "date": "2026-12-05",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_76"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60847"
+    },
+    {
       "performanceId": "P2612_39",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
@@ -555,6 +625,19 @@
         "member_48"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60740"
+    },
+    {
+      "performanceId": "P2612_121",
+      "category": "メディア",
+      "title": "スターキャット12（地デジ12ch）「ドラナビ」",
+      "date": "2026-12-05",
+      "time": "13:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60943"
     },
     {
       "performanceId": "P2612_94",
@@ -645,6 +728,21 @@
         "member_49"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60918"
+    },
+    {
+      "performanceId": "P2612_120",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2026-12-05",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_67",
+        "member_75"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60939"
     },
     {
       "performanceId": "P2612_27",
@@ -943,6 +1041,22 @@
       "link": "https://ske48.co.jp/schedule/detail/60725"
     },
     {
+      "performanceId": "P2612_122",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2026-12-07",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_26",
+        "member_34",
+        "member_72"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60935"
+    },
+    {
       "performanceId": "P2612_01",
       "category": "イベント",
       "title": "「arrowsプレゼンツ SKE48 8期生トークショー＆ファン交流イベント」",
@@ -1107,6 +1221,21 @@
         "member_92"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60728"
+    },
+    {
+      "performanceId": "P2612_123",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48 なるべくしゃべりたい」",
+      "date": "2026-12-10",
+      "time": "23:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48",
+        "member_77",
+        "member_99"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60948"
     },
     {
       "performanceId": "P2612_74",
@@ -1344,6 +1473,21 @@
       }
     },
     {
+      "performanceId": "P2612_124",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2026-12-12",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_67",
+        "member_75"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60940"
+    },
+    {
       "performanceId": "P2612_45",
       "category": "メディア",
       "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
@@ -1520,6 +1664,22 @@
         "member_92"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60633"
+    },
+    {
+      "performanceId": "P2612_125",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2026-12-14",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_26",
+        "member_34",
+        "member_72"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60936"
     },
     {
       "performanceId": "P2612_50",
@@ -1747,6 +1907,21 @@
       "link": "https://ske48.co.jp/schedule/detail/60742"
     },
     {
+      "performanceId": "P2612_126",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2026-12-19",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_67",
+        "member_75"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60941"
+    },
+    {
       "performanceId": "P2612_54",
       "category": "メディア",
       "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
@@ -1825,6 +2000,22 @@
         "member_91"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60863"
+    },
+    {
+      "performanceId": "P2612_127",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2026-12-21",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_26",
+        "member_34",
+        "member_72"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60937"
     },
     {
       "performanceId": "P2612_89",
@@ -2032,6 +2223,21 @@
       "link": "https://ske48.co.jp/schedule/detail/60743"
     },
     {
+      "performanceId": "P2612_128",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2026-12-26",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_67",
+        "member_75"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60942"
+    },
+    {
       "performanceId": "P2612_63",
       "category": "メディア",
       "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
@@ -2096,6 +2302,22 @@
         "member_55"
       ],
       "link": "https://ske48.co.jp/schedule/detail/47813"
+    },
+    {
+      "performanceId": "P2612_129",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2026-12-28",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_26",
+        "member_34",
+        "member_72"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60938"
     },
     {
       "performanceId": "P2612_66",

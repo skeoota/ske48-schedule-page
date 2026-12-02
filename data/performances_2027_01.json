@@ -2,6 +2,39 @@
   "yearMonth": "2027-01",
   "performances": [
     {
+      "performanceId": "P2701_08",
+      "category": "イベント",
+      "title": "第2回 おとなの秘密基地展 トークセッション",
+      "date": "2027-01-11",
+      "time": "",
+      "venue": "電気文化会館 5F イベントホール （名古屋市中区栄2－2－5）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_8"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60924"
+    },
+    {
+      "performanceId": "P2701_09",
+      "category": "イベント",
+      "title": "「SHIGA IDOL COLLECTION “PREMIUM” 2027」",
+      "date": "2027-01-16",
+      "time": "",
+      "venue": "大津市民会館 大ホール（ 滋賀県大津市島の関 14-1 ）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16",
+        "member_43",
+        "member_44",
+        "member_49",
+        "member_74",
+        "member_78",
+        "member_81",
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60930"
+    },
+    {
       "performanceId": "P2701_01",
       "category": "イベント",
       "title": "TOKAI RADIO公開収録 みつ吉とＳＫＥ４８の愉快な仲間たち！みつ吉フェスやっちゃうでちょっ！Part４ ～２じゃないよ放送４０００回突破したからって調子に乗ってる場合じゃないよ！～",
