@@ -266,6 +266,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60462"
     },
     {
+      "performanceId": "P2612_131",
+      "category": "メディア",
+      "title": "エフエム熊本「FMK RADIO BUSTERS」",
+      "date": "2026-12-03",
+      "time": "16:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60956"
+    },
+    {
       "performanceId": "P2612_70",
       "category": "公演",
       "title": "チームE「RESET」公演 井田玲音名生誕祭＜18:30開演＞",
@@ -413,6 +426,19 @@
         "member_67"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60833"
+    },
+    {
+      "performanceId": "P2612_132",
+      "category": "メディア",
+      "title": "「Walkerplus」",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_4"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60955"
     },
     {
       "performanceId": "P2612_71",
@@ -612,6 +638,22 @@
         "member_76"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60847"
+    },
+    {
+      "performanceId": "P2612_130",
+      "category": "イベント",
+      "title": "FC岐阜応援隊「FC岐阜 vs レイラック滋賀FC」",
+      "date": "2026-12-05",
+      "time": "",
+      "venue": "岐阜メモリアルセンター ヒマラヤスタジアム岐阜 （ 岐阜市長良福光大野２６７５−２８）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_67",
+        "member_76",
+        "member_78"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60950"
     },
     {
       "performanceId": "P2612_39",
@@ -1155,6 +1197,20 @@
         "member_91"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60727"
+    },
+    {
+      "performanceId": "P2612_133",
+      "category": "メディア",
+      "title": "テレビ愛知「愛知あたりまえ俱楽部」",
+      "date": "2026-12-09",
+      "time": "22:58",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_9",
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60573"
     },
     {
       "performanceId": "P2612_22",
@@ -2302,6 +2358,22 @@
         "member_55"
       ],
       "link": "https://ske48.co.jp/schedule/detail/47813"
+    },
+    {
+      "performanceId": "P2612_134",
+      "category": "メディア",
+      "title": "「TopYellNEO」発売日",
+      "date": "2026-12-28",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5",
+        "member_96",
+        "member_97",
+        "member_102"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60959"
     },
     {
       "performanceId": "P2612_129",
