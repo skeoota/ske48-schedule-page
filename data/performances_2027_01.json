@@ -2,6 +2,24 @@
   "yearMonth": "2027-01",
   "performances": [
     {
+      "performanceId": "P2701_10",
+      "category": "イベント",
+      "title": "「HAB金沢アイドルフェス Supported by SUNTORY ALL-FREE」",
+      "date": "2027-01-10",
+      "time": "",
+      "venue": "本多の森 北電ホール（金沢市石引４丁目１７ − １）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16",
+        "member_23",
+        "member_44",
+        "member_67",
+        "member_78",
+        "member_81"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60971"
+    },
+    {
       "performanceId": "P2701_08",
       "category": "イベント",
       "title": "第2回 おとなの秘密基地展 トークセッション",

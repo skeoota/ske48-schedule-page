@@ -415,6 +415,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60931"
     },
     {
+      "performanceId": "P2612_139",
+      "category": "メディア",
+      "title": "「aispo!web」",
+      "date": "2026-12-04",
+      "time": "17:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60965"
+    },
+    {
       "performanceId": "P2612_106",
       "category": "メディア",
       "title": "テレビ愛知「キン・ドニーチ」",
@@ -780,9 +793,9 @@
       "venue": "외부 행사장",
       "status": "SCHEDULED",
       "castIds": [
-        "member_3",
-        "member_67",
-        "member_75"
+        "member_4",
+        "member_16",
+        "member_67"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60939"
     },
@@ -1309,6 +1322,35 @@
       "link": "https://ske48.co.jp/schedule/detail/60790"
     },
     {
+      "performanceId": "P2612_140",
+      "category": "メディア",
+      "title": "第6回 チーム対抗！#SHOWROOMバラエティバトル！",
+      "date": "2026-12-11",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_77",
+        "member_78",
+        "member_102"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60927"
+    },
+    {
+      "performanceId": "P2612_141",
+      "category": "メディア",
+      "title": "テレビ愛知「キン・ドニーチ」",
+      "date": "2026-12-11",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60954"
+    },
+    {
       "performanceId": "P2612_99",
       "category": "公演",
       "title": "チームKⅡ「シアターの女神」公演＜18:30開演＞",
@@ -1803,6 +1845,126 @@
       "link": "https://ske48.co.jp/schedule/detail/60464"
     },
     {
+      "performanceId": "P2612_135",
+      "category": "公演",
+      "title": "TOKAI RADIO「SKE48の作戦会議」第3回公開収録＜19:00開演＞",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_90",
+        "member_26",
+        "member_74",
+        "member_89"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60967",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月4日(金)18:00～12月6日(日)23:59",
+        "lotteryResultPeriod": "2026年12月9日(水)15:00～12月9日(水)23:00",
+        "ticketDisplay": "2026年12月10日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月10日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※チケット料金は 2,000円 となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=51&stk=e2681415d3983a5c8c4490326d7021cd"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=52&stk=1004f9ddc2e7de84dd35c778271f1ef6"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=53&stk=d48a1e8f36f8b09780d1248a98b54b21"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=54&stk=cd96d5303a0901c2de7614a3ae9ece13"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=55&stk=b2ef84c8547c6608586bc4a2ae4cf1bf"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
+      "performanceId": "P2612_136",
+      "category": "公演",
+      "title": "「可能性こそが未来」公演＜18:00開演＞",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_96",
+        "member_82",
+        "member_94",
+        "member_95",
+        "member_86",
+        "member_100",
+        "member_92",
+        "member_106",
+        "member_101",
+        "member_109",
+        "member_102",
+        "member_110"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60968",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月4日(金)18:00～12月6日(日)23:59",
+        "lotteryResultPeriod": "2026年12月9日(水)15:00～12月9日(水)23:00",
+        "ticketDisplay": "2026年12月10日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月10日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=56&stk=9a23f7468dcfb7bbcf0969c58703378a"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=57&stk=eac1e43f6bd9aced56fe3fadcd9cc831"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=58&stk=338131742b535492bb133bc704d93501"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=59&stk=fcf17edd59a57ee381c295da5bf5e87a"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=60&stk=b071148e8f768f7969d6106304320d35"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
       "performanceId": "P2612_109",
       "category": "メディア",
       "title": "FM AICHI 「FUJIMAKI GROUP presents SKE48のF&Cミュージック」",
@@ -1845,7 +2007,47 @@
         "member_104",
         "member_108"
       ],
-      "link": "https://ske48.co.jp/schedule/detail/60288"
+      "link": "https://ske48.co.jp/schedule/detail/60288",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月4日(金)18:00～12月6日(日)23:59",
+        "lotteryResultPeriod": "2026年12月9日(水)15:00～12月9日(水)23:00",
+        "ticketDisplay": "2026年12月10日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月10日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=61&stk=9f315e850b86c5a74eba04d8371fc865"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=62&stk=dfe537e83073a54b5643bde9284e2458"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=63&stk=8dc6387862937b25cd9916fbbf43615a"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=64&stk=213693d379dd42f5a7af7a39b6ee84ab"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=65&stk=242378fb7c108eaf948999d1177dc47f"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
     },
     {
       "performanceId": "P2612_14",
@@ -1863,7 +2065,47 @@
         "member_104",
         "member_108"
       ],
-      "link": "https://ske48.co.jp/schedule/detail/60429"
+      "link": "https://ske48.co.jp/schedule/detail/60429",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月4日(金)18:00～12月6日(日)23:59",
+        "lotteryResultPeriod": "2026年12月9日(水)15:00～12月9日(水)23:00",
+        "ticketDisplay": "2026年12月10日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月10日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=61&stk=9f315e850b86c5a74eba04d8371fc865"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=62&stk=dfe537e83073a54b5643bde9284e2458"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=63&stk=8dc6387862937b25cd9916fbbf43615a"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=64&stk=213693d379dd42f5a7af7a39b6ee84ab"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=65&stk=242378fb7c108eaf948999d1177dc47f"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
     },
     {
       "performanceId": "P2612_53",
@@ -1963,6 +2205,70 @@
       "link": "https://ske48.co.jp/schedule/detail/60742"
     },
     {
+      "performanceId": "P2612_137",
+      "category": "公演",
+      "title": "チームKⅡ「シアターの女神」公演＜17:00開演＞",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_67",
+        "member_5",
+        "member_82",
+        "member_8",
+        "member_94",
+        "member_95",
+        "member_86",
+        "member_97",
+        "member_52",
+        "member_75",
+        "member_100",
+        "member_19"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60969",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月4日(金)18:00～12月6日(日)23:59",
+        "lotteryResultPeriod": "2026年12月9日(水)15:00～12月9日(水)23:00",
+        "ticketDisplay": "2026年12月10日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月10日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=61&stk=9f315e850b86c5a74eba04d8371fc865"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=62&stk=dfe537e83073a54b5643bde9284e2458"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=63&stk=8dc6387862937b25cd9916fbbf43615a"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=64&stk=213693d379dd42f5a7af7a39b6ee84ab"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=65&stk=242378fb7c108eaf948999d1177dc47f"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
       "performanceId": "P2612_126",
       "category": "メディア",
       "title": "岐阜放送「SKE48のひだまりハートカフェ」",
@@ -2056,6 +2362,70 @@
         "member_91"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60863"
+    },
+    {
+      "performanceId": "P2612_138",
+      "category": "公演",
+      "title": "チームE「RESET」公演 太田愛恵生誕祭＜18:30開演＞",
+      "date": "2026-12-21",
+      "time": "18:30",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64",
+        "member_2",
+        "member_44",
+        "member_47",
+        "member_92",
+        "member_74",
+        "member_85",
+        "member_34",
+        "member_13",
+        "member_72",
+        "member_89",
+        "member_78"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60970",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月4日(金)18:00～12月6日(日)23:59",
+        "lotteryResultPeriod": "2026年12月9日(水)15:00～12月9日(水)23:00",
+        "ticketDisplay": "2026年12月10日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月10日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠(生誕祭確約枠)」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=66&stk=148e8932341a8ce1852bfd9ca6abc813"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=67&stk=672b5030bc7081871b09f5bf85907116"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=68&stk=af9940b2990eb6faa4d5a0c17bd5a34f"
+          },
+          {
+            "name": "[100発100中/98中権利枠(生誕祭確約枠)] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=69&stk=a0ca2141624b7f3ef64b5649d1159c4a"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=70&stk=760fcf1093492208e57c4b248445fe55"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
     },
     {
       "performanceId": "P2612_127",
