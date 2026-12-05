@@ -1112,6 +1112,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60935"
     },
     {
+      "performanceId": "P2612_142",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-07",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_78",
+        "member_99"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60610"
+    },
+    {
       "performanceId": "P2612_01",
       "category": "イベント",
       "title": "「arrowsプレゼンツ SKE48 8期生トークショー＆ファン交流イベント」",
@@ -1184,6 +1198,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60479"
     },
     {
+      "performanceId": "P2612_143",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-08",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_81",
+        "member_97"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60611"
+    },
+    {
       "performanceId": "P2612_16",
       "category": "メディア",
       "title": "響ラジオステーション「SKE48 二次元同好会 好きが高じて暴走してしまうこともあるかもしれません！」",
@@ -1210,6 +1238,20 @@
         "member_91"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60727"
+    },
+    {
+      "performanceId": "P2612_144",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-09",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_77",
+        "member_102"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60612"
     },
     {
       "performanceId": "P2612_133",
@@ -1292,6 +1334,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60728"
     },
     {
+      "performanceId": "P2612_145",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-10",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_67",
+        "member_95"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60613"
+    },
+    {
       "performanceId": "P2612_123",
       "category": "メディア",
       "title": "CBCラジオ「SKE48 なるべくしゃべりたい」",
@@ -1336,6 +1392,20 @@
         "member_102"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60927"
+    },
+    {
+      "performanceId": "P2612_147",
+      "category": "メディア",
+      "title": "ZIP-FM「FAIR NEXT INNOVATION  ICONIC MOMENTS」",
+      "date": "2026-12-11",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_74",
+        "member_79"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60932"
     },
     {
       "performanceId": "P2612_141",
@@ -1442,6 +1512,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60471"
     },
     {
+      "performanceId": "P2612_146",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-11",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5",
+        "member_9"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60614"
+    },
+    {
       "performanceId": "P2612_02",
       "category": "イベント",
       "title": "劇団☆龍(Dragon)童子「月の子-Lunae Hostia-」アフターイベント",
@@ -1479,6 +1563,21 @@
         "member_13"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60749"
+    },
+    {
+      "performanceId": "P2612_148",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡1+1+1は3じゃないよ！」",
+      "date": "2026-12-12",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_43",
+        "member_67"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60976"
     },
     {
       "performanceId": "P2612_47",
@@ -2177,45 +2276,18 @@
       "link": "https://ske48.co.jp/schedule/detail/60583"
     },
     {
-      "performanceId": "P2612_21",
-      "category": "メディア",
-      "title": "「NAGANO Christmas Market 2026」",
-      "date": "2026-12-19",
-      "time": "11:00",
-      "venue": "長野駅東口公園",
-      "status": "SCHEDULED",
-      "castIds": [
-        "member_43",
-        "member_81",
-        "member_91"
-      ],
-      "link": "https://ske48.co.jp/schedule/detail/60668"
-    },
-    {
-      "performanceId": "P2612_56",
-      "category": "メディア",
-      "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
-      "date": "2026-12-19",
-      "time": "11:00",
-      "venue": "외부 행사장",
-      "status": "SCHEDULED",
-      "castIds": [
-        "member_48"
-      ],
-      "link": "https://ske48.co.jp/schedule/detail/60742"
-    },
-    {
       "performanceId": "P2612_137",
       "category": "公演",
       "title": "チームKⅡ「シアターの女神」公演＜17:00開演＞",
       "date": "2026-12-19",
-      "time": "17:00",
-      "venue": "SKE48劇場",
+      "time": "",
+      "venue": "외부 행사장",
       "status": "SCHEDULED",
       "castIds": [
         "member_67",
         "member_5",
         "member_82",
+        "member_48",
         "member_8",
         "member_94",
         "member_95",
@@ -2223,7 +2295,6 @@
         "member_97",
         "member_52",
         "member_75",
-        "member_100",
         "member_19"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60969",
@@ -2267,6 +2338,34 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2612_21",
+      "category": "メディア",
+      "title": "「NAGANO Christmas Market 2026」",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "venue": "長野駅東口公園",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43",
+        "member_81",
+        "member_91"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60668"
+    },
+    {
+      "performanceId": "P2612_56",
+      "category": "メディア",
+      "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60742"
     },
     {
       "performanceId": "P2612_126",
