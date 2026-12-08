@@ -1606,6 +1606,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60758"
     },
     {
+      "performanceId": "P2612_150",
+      "category": "メディア",
+      "title": "スターキャット12（地デジ12ch）「ドラナビ」",
+      "date": "2026-12-12",
+      "time": "13:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60995"
+    },
+    {
       "performanceId": "P2612_100",
       "category": "公演",
       "title": "「可能性こそが未来」公演＜17:00開演＞",
@@ -1892,6 +1905,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60936"
     },
     {
+      "performanceId": "P2612_151",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-14",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44",
+        "member_78"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60615"
+    },
+    {
       "performanceId": "P2612_50",
       "category": "メディア",
       "title": "K-MIX「Pococha presents SKE48 赤堀君江の『きみのはなし。』」",
@@ -1903,6 +1930,20 @@
         "member_2"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60480"
+    },
+    {
+      "performanceId": "P2612_152",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-15",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49",
+        "member_81"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60616"
     },
     {
       "performanceId": "P2612_08",
@@ -1929,6 +1970,20 @@
         "member_85"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60921"
+    },
+    {
+      "performanceId": "P2612_153",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-16",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_76",
+        "member_77"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60617"
     },
     {
       "performanceId": "P2612_09",
@@ -2011,6 +2066,20 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2612_154",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-17",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_74"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60618"
     },
     {
       "performanceId": "P2612_136",
@@ -2102,6 +2171,20 @@
         "member_44"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60472"
+    },
+    {
+      "performanceId": "P2612_155",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-18",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60619"
     },
     {
       "performanceId": "P2612_11",
