@@ -1740,6 +1740,23 @@
       "link": "https://ske48.co.jp/schedule/detail/60791"
     },
     {
+      "performanceId": "P2612_157",
+      "category": "イベント",
+      "title": "「SKE48 × ガイア」訪店第7弾",
+      "date": "2026-12-13",
+      "time": "",
+      "venue": "メガガイア一宮",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_44",
+        "member_47",
+        "member_64",
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60987"
+    },
+    {
       "performanceId": "P2612_18",
       "category": "イベント",
       "title": "LOVEあいち・スペシャルコラボ「あいちロボフェス2026・みんなでつくろう！ロボットとくらす未来！」",
@@ -1972,6 +1989,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60921"
     },
     {
+      "performanceId": "P2612_159",
+      "category": "メディア",
+      "title": "CBCラジオ「ラジノバ」",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_47"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60993"
+    },
+    {
       "performanceId": "P2612_153",
       "category": "メディア",
       "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
@@ -1984,6 +2014,20 @@
         "member_77"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60617"
+    },
+    {
+      "performanceId": "P2612_158",
+      "category": "メディア",
+      "title": "テレビ愛知「愛知あたりまえ俱楽部」",
+      "date": "2026-12-16",
+      "time": "22:58",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_9",
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60574"
     },
     {
       "performanceId": "P2612_09",
@@ -2521,6 +2565,32 @@
         "member_16"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60746"
+    },
+    {
+      "performanceId": "P2612_156",
+      "category": "公演",
+      "title": "SKE48 バラエティアイドル育成プロジェクト「ミカンのむき方」＜17:00開演＞",
+      "date": "2026-12-20",
+      "time": "",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "テレビ愛知では",
+        "MCは",
+        "member_4",
+        "member_50",
+        "member_9",
+        "member_16",
+        "member_5",
+        "member_8",
+        "member_52",
+        "member_2",
+        "member_34",
+        "一律￥2",
+        "000",
+        "メール本文　氏名"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61002"
     },
     {
       "performanceId": "P2612_78",
