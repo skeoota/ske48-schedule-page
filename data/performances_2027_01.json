@@ -2,6 +2,19 @@
   "yearMonth": "2027-01",
   "performances": [
     {
+      "performanceId": "P2701_11",
+      "category": "メディア",
+      "title": "メ～テレ「Digった！」",
+      "date": "2027-01-05",
+      "time": "11:40",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_19"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61011"
+    },
+    {
       "performanceId": "P2701_10",
       "category": "イベント",
       "title": "「HAB金沢アイドルフェス Supported by SUNTORY ALL-FREE」",

@@ -1408,6 +1408,25 @@
       "link": "https://ske48.co.jp/schedule/detail/60932"
     },
     {
+      "performanceId": "P2612_160",
+      "category": "イベント",
+      "title": "「SKE48 PETIT CAFÉ」",
+      "date": "2026-12-11",
+      "time": "",
+      "venue": "サンシャインサカエ 1F",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_77",
+        "member_81",
+        "member_85",
+        "member_86",
+        "member_96",
+        "member_97",
+        "member_102"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61009"
+    },
+    {
       "performanceId": "P2612_141",
       "category": "メディア",
       "title": "テレビ愛知「キン・ドニーチ」",
@@ -2764,6 +2783,19 @@
         "member_104"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60865"
+    },
+    {
+      "performanceId": "P2612_161",
+      "category": "メディア",
+      "title": "メ～テレ「Digった！」",
+      "date": "2026-12-23",
+      "time": "11:40",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_19"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61010"
     },
     {
       "performanceId": "P2612_17",
