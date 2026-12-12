@@ -15,6 +15,47 @@
       "link": "https://ske48.co.jp/schedule/detail/61011"
     },
     {
+      "performanceId": "P2701_12",
+      "category": "イベント",
+      "title": "「TOKAI RADIO ガッツナイター 新春スペシャルトークショー 大野雄大と愉快な仲間たち」",
+      "date": "2027-01-05",
+      "time": "17:40",
+      "venue": "ボートレース蒲郡 （愛知県蒲郡市竹谷町太田新田 1-1）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61018"
+    },
+    {
+      "performanceId": "P2701_13",
+      "category": "イベント",
+      "title": "CBCラジオ「SKE48 なるべくしゃべりたい公開録音 vol.24」",
+      "date": "2027-01-08",
+      "time": "",
+      "venue": "CBC1スタホール（愛知県名古屋市中区新栄1-2-8 CBC会",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_44",
+        "member_81"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61029"
+    },
+    {
+      "performanceId": "P2701_14",
+      "category": "イベント",
+      "title": "「IBARAKI GAMING DAY 2027」",
+      "date": "2027-01-09",
+      "time": "",
+      "venue": "T.S BUIL ( 茨城県つくば市吾妻 1-11-1)",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_93"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61030"
+    },
+    {
       "performanceId": "P2701_10",
       "category": "イベント",
       "title": "「HAB金沢アイドルフェス Supported by SUNTORY ALL-FREE」",
@@ -137,6 +178,22 @@
         "member_104"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60552"
+    },
+    {
+      "performanceId": "P2701_15",
+      "category": "メディア",
+      "title": "SHOWROOM『恋シュンの旬』",
+      "date": "2027-01-22",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13",
+        "member_48",
+        "member_77",
+        "member_96"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61015"
     },
     {
       "performanceId": "P2701_03",
