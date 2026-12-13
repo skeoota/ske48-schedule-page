@@ -2465,6 +2465,25 @@
       "link": "https://ske48.co.jp/schedule/detail/60583"
     },
     {
+      "performanceId": "P2612_168",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡1+1+1は3じゃないよ！」",
+      "date": "2026-12-19",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_4",
+        "member_5",
+        "member_8",
+        "member_9",
+        "member_16",
+        "member_50",
+        "member_52"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60977"
+    },
+    {
       "performanceId": "P2612_21",
       "category": "メディア",
       "title": "「NAGANO Christmas Market 2026」",
