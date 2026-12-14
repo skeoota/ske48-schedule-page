@@ -2161,6 +2161,21 @@
       "link": "https://ske48.co.jp/schedule/detail/60618"
     },
     {
+      "performanceId": "P2612_170",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48 なるべくしゃべりたい」",
+      "date": "2026-12-17",
+      "time": "23:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43",
+        "member_49",
+        "member_50"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61038"
+    },
+    {
       "performanceId": "P2612_166",
       "category": "メディア",
       "title": "ZIP-FM「FAIR NEXT INNOVATION  ICONIC MOMENTS」",
@@ -2661,6 +2676,20 @@
       "link": "https://ske48.co.jp/schedule/detail/61002"
     },
     {
+      "performanceId": "P2612_171",
+      "category": "メディア",
+      "title": "東海テレビ「競馬BEAT」",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61045"
+    },
+    {
       "performanceId": "P2612_167",
       "category": "メディア",
       "title": "FM AICHI「名フィル60周年記念特番 おしえて！川瀬先生」",
@@ -2790,6 +2819,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60937"
     },
     {
+      "performanceId": "P2612_172",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-21",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_101"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60620"
+    },
+    {
       "performanceId": "P2612_89",
       "category": "イベント",
       "title": "「SKE48 オンラインクリスマスパーティー」",
@@ -2889,6 +2932,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60481"
     },
     {
+      "performanceId": "P2612_173",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-22",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_104",
+        "member_109"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60621"
+    },
+    {
       "performanceId": "P2612_90",
       "category": "イベント",
       "title": "「SKE48 オンラインクリスマスパーティー」",
@@ -2938,6 +2995,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60495"
     },
     {
+      "performanceId": "P2612_174",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-23",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_34"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60622"
+    },
+    {
       "performanceId": "P2612_59",
       "category": "メディア",
       "title": "やしの実FM（エフエム豊橋）「さとかほLAB」",
@@ -2971,6 +3042,35 @@
         "member_100"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60866"
+    },
+    {
+      "performanceId": "P2612_175",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-24",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_19",
+        "member_93"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60623"
+    },
+    {
+      "performanceId": "P2612_176",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48 なるべくしゃべりたい」",
+      "date": "2026-12-24",
+      "time": "23:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43",
+        "member_49",
+        "member_50"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61039"
     },
     {
       "performanceId": "P2612_92",
@@ -3084,6 +3184,20 @@
         "member_44"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60473"
+    },
+    {
+      "performanceId": "P2612_177",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-25",
+      "time": "21:45",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_75",
+        "member_94"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60624"
     },
     {
       "performanceId": "P2612_03",
@@ -3337,6 +3451,17 @@
         "member_26"
       ],
       "link": "https://ske48.co.jp/schedule/detail/58427"
+    },
+    {
+      "performanceId": "P2612_169",
+      "category": "イベント",
+      "title": "「SKE48 14時間テレビ〜大晦日までSKE48(エスケーイー)って最高じゃん？〜2026→2027」",
+      "date": "2026-12-31",
+      "time": "10:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [],
+      "link": "https://ske48.co.jp/schedule/detail/61037"
     }
   ]
 }
