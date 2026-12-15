@@ -2,6 +2,19 @@
   "yearMonth": "2027-01",
   "performances": [
     {
+      "performanceId": "P2701_16",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48入内嶋涼のHpy！ラジオ」",
+      "date": "2027-01-04",
+      "time": "22:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_23"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61044"
+    },
+    {
       "performanceId": "P2701_11",
       "category": "メディア",
       "title": "メ～テレ「Digった！」",

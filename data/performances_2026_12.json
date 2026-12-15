@@ -1971,6 +1971,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60615"
     },
     {
+      "performanceId": "P2612_184",
+      "category": "メディア",
+      "title": "CBCテレビ「ゴゴスマ 〜GO GO! Smile!〜」",
+      "date": "2026-12-15",
+      "time": "13:55",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61071"
+    },
+    {
       "performanceId": "P2612_50",
       "category": "メディア",
       "title": "K-MIX「Pococha presents SKE48 赤堀君江の『きみのはなし。』」",
@@ -2188,6 +2201,19 @@
         "member_77"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60933"
+    },
+    {
+      "performanceId": "P2612_181",
+      "category": "イベント",
+      "title": "「ゴールデンカップ2026（第1回U-18全国ハンドボール選手権大会）」",
+      "date": "2026-12-18",
+      "time": "",
+      "venue": "駒沢オリンピック公園総合運動場 体育館",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61064"
     },
     {
       "performanceId": "P2612_136",
@@ -2499,6 +2525,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60977"
     },
     {
+      "performanceId": "P2612_182",
+      "category": "イベント",
+      "title": "「ゴールデンカップ2026（第1回U-18全国ハンドボール選手権大会）」",
+      "date": "2026-12-19",
+      "time": "",
+      "venue": "駒沢オリンピック公園総合運動場 体育館",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61065"
+    },
+    {
       "performanceId": "P2612_21",
       "category": "メディア",
       "title": "「NAGANO Christmas Market 2026」",
@@ -2589,6 +2628,19 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2612_185",
+      "category": "メディア",
+      "title": "佐賀競馬公式YouTube「てっちゃんのSAGAリベンジャーズ」",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61069"
     },
     {
       "performanceId": "P2612_126",
@@ -2688,6 +2740,19 @@
         "member_49"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61045"
+    },
+    {
+      "performanceId": "P2612_186",
+      "category": "メディア",
+      "title": "佐賀競馬公式YouTube「てっちゃんのSAGAリベンジャーズ」",
+      "date": "2026-12-20",
+      "time": "17:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61070"
     },
     {
       "performanceId": "P2612_167",
@@ -2801,6 +2866,19 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2612_187",
+      "category": "メディア",
+      "title": "FM AICHI「DD HIGH SCHOOL☆トライーネ！」",
+      "date": "2026-12-21",
+      "time": "20:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_93"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61072"
     },
     {
       "performanceId": "P2612_127",
@@ -3159,6 +3237,19 @@
       }
     },
     {
+      "performanceId": "P2612_183",
+      "category": "イベント",
+      "title": "「RIZIN クリスマスファンミーティング supported by 格闘TvR」",
+      "date": "2026-12-25",
+      "time": "",
+      "venue": "神戸館錦通店（名古屋市中区錦1-13-36）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61063"
+    },
+    {
       "performanceId": "P2612_110",
       "category": "メディア",
       "title": "FM AICHI 「FUJIMAKI GROUP presents SKE48のF&Cミュージック」",
@@ -3306,7 +3397,7 @@
       "category": "メディア",
       "title": "テレビ愛知「SKE48 真夜中のウナギたち」",
       "date": "2026-12-27",
-      "time": "24:50",
+      "time": "25:50",
       "venue": "외부 행사장",
       "status": "SCHEDULED",
       "castIds": [
@@ -3411,6 +3502,19 @@
       }
     },
     {
+      "performanceId": "P2612_188",
+      "category": "メディア",
+      "title": "FM AICHI「DD HIGH SCHOOL☆トライーネ！」",
+      "date": "2026-12-28",
+      "time": "20:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_93"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61073"
+    },
+    {
       "performanceId": "P2612_129",
       "category": "メディア",
       "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
@@ -3440,6 +3544,47 @@
       "link": "https://ske48.co.jp/schedule/detail/60482"
     },
     {
+      "performanceId": "P2612_189",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48坂本真凛の年末だよ！りんりんらじお大復活SP」",
+      "date": "2026-12-30",
+      "time": "23:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_9"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61040"
+    },
+    {
+      "performanceId": "P2612_190",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48 井上瑠夏のるーちゃん年末わくわく大作戦ばい♪」",
+      "date": "2026-12-30",
+      "time": "24:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61041"
+    },
+    {
+      "performanceId": "P2612_191",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48 西井美桜と伊藤実希と青木莉樺のみおみきりかまつり2026」",
+      "date": "2026-12-30",
+      "time": "24:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64",
+        "member_67",
+        "member_72"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61042"
+    },
+    {
       "performanceId": "P2612_05",
       "category": "メディア",
       "title": "「中日スポーツ」「東京中日スポーツ 電子版」",
@@ -3462,6 +3607,232 @@
       "status": "SCHEDULED",
       "castIds": [],
       "link": "https://ske48.co.jp/schedule/detail/61037"
+    },
+    {
+      "performanceId": "P2612_178",
+      "category": "公演",
+      "title": "●SKE48 14時間テレビ～大晦日って最高じゃん？～OPENING LIVE！＜10:30開演＞",
+      "date": "2026-12-31",
+      "time": "10:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43",
+        "member_81",
+        "member_23",
+        "member_49",
+        "member_50",
+        "member_9",
+        "member_16",
+        "member_3",
+        "member_67",
+        "member_5",
+        "member_52",
+        "member_44",
+        "member_26",
+        "member_74",
+        "member_85",
+        "member_78"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61054",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月14日(月)18:00～12月17日(木)23:59",
+        "lotteryResultPeriod": "2026年12月22日(火)15:00～12月22日(火)23:00",
+        "ticketDisplay": "2026年12月23日(水)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月23日(水)18:00～公演前日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=96&stk=82223cdeeb03c2c55af14492506b4082"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=97&stk=b596acfe55c37fcf0a8d0db541fdabf4"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=98&stk=cc7b42533fe35b453d9143071793a364"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=99&stk=8cbf4b48de535fcc47cd91c77685147e"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=100&stk=e8c23a492dcb5c5f3bba4d39b998f868"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
+      "performanceId": "P2612_179",
+      "category": "公演",
+      "title": "●SKE48 14時間テレビ～大晦日って最高じゃん？「手をつなぎながら」公演＜14:30開演＞",
+      "date": "2026-12-31",
+      "time": "14:30",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_81",
+        "member_49",
+        "member_99",
+        "member_76",
+        "member_90",
+        "member_48",
+        "member_94",
+        "member_100",
+        "member_89",
+        "member_47",
+        "member_106",
+        "member_110"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61055",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月14日(月)18:00～12月17日(木)23:59",
+        "lotteryResultPeriod": "2026年12月22日(火)15:00～12月22日(火)23:00",
+        "ticketDisplay": "2026年12月23日(水)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月23日(水)18:00～公演前日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=101&stk=0453b9912d2bc6cb3b058bbcc5df71af"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=102&stk=fbe5d2e79f91bb4057ec0cad406cc1d1"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=103&stk=6df6b18c793f7612826628b867065e70"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=104&stk=d64218c31ca8c5644cbaed5abc0f9e44"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=105&stk=e0dcae3f3951471d183cb585f068a38e"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
+      "performanceId": "P2612_180",
+      "category": "公演",
+      "title": "●SKE48 14時間テレビ～大晦日って最高じゃん？～ 2026→2027 COUNT DOWN LIVE！＜22:30開演＞",
+      "date": "2026-12-31",
+      "time": "22:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43",
+        "member_4",
+        "member_23",
+        "member_49",
+        "member_50",
+        "member_96",
+        "member_9",
+        "member_55",
+        "member_16",
+        "member_77",
+        "member_91",
+        "member_79",
+        "member_3",
+        "member_67",
+        "member_5",
+        "member_82",
+        "member_48",
+        "member_93",
+        "member_8",
+        "member_95",
+        "member_97",
+        "member_86",
+        "member_52",
+        "member_75",
+        "member_19",
+        "member_104",
+        "member_64",
+        "member_2",
+        "member_44",
+        "member_47",
+        "member_26",
+        "member_92",
+        "member_74",
+        "member_85",
+        "member_34",
+        "member_13",
+        "member_72",
+        "member_78",
+        "member_108",
+        "member_101",
+        "member_109",
+        "member_102"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61056",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月14日(月)18:00～12月17日(木)23:59",
+        "lotteryResultPeriod": "2026年12月22日(火)15:00～12月22日(火)23:00",
+        "ticketDisplay": "2026年12月23日(水)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2026年12月23日(水)18:00～公演前日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※未成年者の応募は不可となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=106&stk=07979a761c24dab862129ba79d12805e"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=107&stk=2be4787f68aae284905825503eaa0d26"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=108&stk=937ba272d45b49c579d33e7193a1e466"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=109&stk=bc52f5aa0de50b97287972022089c7b5"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15668&precede=110&stk=290447c621695c1c891e05c5b181d981"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15668"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
     }
   ]
 }
