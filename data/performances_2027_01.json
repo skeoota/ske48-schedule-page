@@ -145,11 +145,11 @@
         "member_78",
         "member_79",
         "member_81",
+        "member_85",
         "member_86",
         "member_89",
         "member_90",
         "member_91",
-        "member_93",
         "member_94",
         "member_95",
         "member_110"
@@ -168,6 +168,21 @@
         "member_109"
       ],
       "link": "https://ske48.co.jp/schedule/detail/59184"
+    },
+    {
+      "performanceId": "P2701_17",
+      "category": "イベント",
+      "title": "豊田自動織機『シャトルズ愛知』ホームゲーム",
+      "date": "2027-01-17",
+      "time": "",
+      "venue": "ウェーブスタジアム刈谷 （愛知県刈谷市築地町荒田1）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_19",
+        "member_93",
+        "member_100"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61076"
     },
     {
       "performanceId": "P2701_02",

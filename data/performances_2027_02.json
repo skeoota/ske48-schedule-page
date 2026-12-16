@@ -1,4 +1,62 @@
 {
   "yearMonth": "2027-02",
-  "performances": []
+  "performances": [
+    {
+      "performanceId": "P2702_01",
+      "category": "イベント",
+      "title": "TOKAI RADIO VOICE ACT「天国行きのバス」",
+      "date": "2027-02-12",
+      "time": "",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16",
+        "member_44",
+        "member_47",
+        "member_64",
+        "member_74",
+        "member_77",
+        "member_89"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61077"
+    },
+    {
+      "performanceId": "P2702_02",
+      "category": "イベント",
+      "title": "TOKAI RADIO VOICE ACT「天国行きのバス」",
+      "date": "2027-02-13",
+      "time": "",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16",
+        "member_44",
+        "member_47",
+        "member_64",
+        "member_74",
+        "member_77",
+        "member_89"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61078"
+    },
+    {
+      "performanceId": "P2702_03",
+      "category": "イベント",
+      "title": "TOKAI RADIO VOICE ACT「天国行きのバス」",
+      "date": "2027-02-14",
+      "time": "",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16",
+        "member_44",
+        "member_47",
+        "member_64",
+        "member_74",
+        "member_77",
+        "member_89"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61079"
+    }
+  ]
 }
