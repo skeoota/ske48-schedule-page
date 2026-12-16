@@ -1971,6 +1971,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60615"
     },
     {
+      "performanceId": "P2612_192",
+      "category": "メディア",
+      "title": "「中日スポーツ」ボートレース予想サイト 【なっきぃのラッキーレーサー】",
+      "date": "2026-12-15",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61081"
+    },
+    {
       "performanceId": "P2612_184",
       "category": "メディア",
       "title": "CBCテレビ「ゴゴスマ 〜GO GO! Smile!〜」",
@@ -2035,6 +2048,19 @@
         "member_85"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60921"
+    },
+    {
+      "performanceId": "P2612_193",
+      "category": "メディア",
+      "title": "「週刊SPA!」",
+      "date": "2026-12-16",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_110"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61082"
     },
     {
       "performanceId": "P2612_159",
@@ -3087,6 +3113,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60622"
     },
     {
+      "performanceId": "P2612_194",
+      "category": "メディア",
+      "title": "テレビ愛知「愛知あたりまえ俱楽部」",
+      "date": "2026-12-23",
+      "time": "22:58",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_9",
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60575"
+    },
+    {
       "performanceId": "P2612_59",
       "category": "メディア",
       "title": "やしの実FM（エフエム豊橋）「さとかほLAB」",
@@ -3120,6 +3160,20 @@
         "member_100"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60866"
+    },
+    {
+      "performanceId": "P2612_195",
+      "category": "メディア",
+      "title": "RKBラジオ「RADIBANG!ラジ絆」",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_77",
+        "member_96"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61083"
     },
     {
       "performanceId": "P2612_175",
@@ -3542,6 +3596,20 @@
         "member_2"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60482"
+    },
+    {
+      "performanceId": "P2612_196",
+      "category": "メディア",
+      "title": "FM滋賀「キャッチ！」",
+      "date": "2026-12-30",
+      "time": "14:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_78",
+        "member_102"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60432"
     },
     {
       "performanceId": "P2612_189",
