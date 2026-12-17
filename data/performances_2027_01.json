@@ -2,6 +2,19 @@
   "yearMonth": "2027-01",
   "performances": [
     {
+      "performanceId": "P2701_18",
+      "category": "メディア",
+      "title": "CBCラジオ「城所杏由音のグランパスタイム」",
+      "date": "2027-01-01",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60994"
+    },
+    {
       "performanceId": "P2701_16",
       "category": "メディア",
       "title": "岐阜放送「SKE48入内嶋涼のHpy！ラジオ」",

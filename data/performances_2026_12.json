@@ -2565,7 +2565,7 @@
     },
     {
       "performanceId": "P2612_21",
-      "category": "メディア",
+      "category": "イベント",
       "title": "「NAGANO Christmas Market 2026」",
       "date": "2026-12-19",
       "time": "11:00",
@@ -2792,6 +2792,22 @@
         "member_48"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61026"
+    },
+    {
+      "performanceId": "P2612_198",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48の作戦会議 supported by Pococha」",
+      "date": "2026-12-20",
+      "time": "19:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_74",
+        "member_89",
+        "member_90"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61090"
     },
     {
       "performanceId": "P2612_78",
@@ -3304,6 +3320,22 @@
       "link": "https://ske48.co.jp/schedule/detail/61063"
     },
     {
+      "performanceId": "P2612_197",
+      "category": "イベント",
+      "title": "「SKE48 PETIT CAFÉ」",
+      "date": "2026-12-25",
+      "time": "",
+      "venue": "サンシャインサカエ 1F",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_47",
+        "member_55",
+        "member_81",
+        "member_92"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61093"
+    },
+    {
       "performanceId": "P2612_110",
       "category": "メディア",
       "title": "FM AICHI 「FUJIMAKI GROUP presents SKE48のF&Cミュージック」",
@@ -3316,6 +3348,19 @@
         "member_48"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60905"
+    },
+    {
+      "performanceId": "P2612_199",
+      "category": "メディア",
+      "title": "スポナビ競馬YouTubeライブ「有馬記念2026 ライブ予想会」",
+      "date": "2026-12-25",
+      "time": "20:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61086"
     },
     {
       "performanceId": "P2612_60",
@@ -3445,6 +3490,22 @@
         "member_16"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60747"
+    },
+    {
+      "performanceId": "P2612_200",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48の作戦会議 supported by Pococha」",
+      "date": "2026-12-27",
+      "time": "19:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_74",
+        "member_89",
+        "member_90"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61091"
     },
     {
       "performanceId": "P2612_87",
@@ -3606,6 +3667,7 @@
       "venue": "외부 행사장",
       "status": "SCHEDULED",
       "castIds": [
+        "member_16",
         "member_78",
         "member_102"
       ],
@@ -3824,7 +3886,6 @@
         "member_50",
         "member_96",
         "member_9",
-        "member_55",
         "member_16",
         "member_77",
         "member_91",
