@@ -2592,6 +2592,21 @@
       "link": "https://ske48.co.jp/schedule/detail/60742"
     },
     {
+      "performanceId": "P2612_201",
+      "category": "メディア",
+      "title": "長野朝日放送「駅テレマルシェ」",
+      "date": "2026-12-19",
+      "time": "11:15",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43",
+        "member_81",
+        "member_91"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61119"
+    },
+    {
       "performanceId": "P2612_137",
       "category": "公演",
       "title": "チームKⅡ「シアターの女神」公演＜17:00開演＞",
@@ -3334,6 +3349,35 @@
         "member_92"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61093"
+    },
+    {
+      "performanceId": "P2612_202",
+      "category": "メディア",
+      "title": "ZIP-FM「FAIR NEXT INNOVATION  ICONIC MOMENTS」",
+      "date": "2026-12-25",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_74",
+        "member_77",
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60934"
+    },
+    {
+      "performanceId": "P2612_203",
+      "category": "メディア",
+      "title": "「Rolling Stone Japan vol.37」",
+      "date": "2026-12-25",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16",
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61118"
     },
     {
       "performanceId": "P2612_110",

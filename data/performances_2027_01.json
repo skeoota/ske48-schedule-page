@@ -350,6 +350,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61030"
     },
     {
+      "performanceId": "P2701_26",
+      "category": "メディア",
+      "title": "メ〜テレ「ドデスカ！」",
+      "date": "2027-01-09",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60813"
+    },
+    {
       "performanceId": "P2701_23",
       "category": "公演",
       "title": "チームS「ずっと君を探している」公演＜17:00開演＞",
