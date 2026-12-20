@@ -2769,6 +2769,26 @@
       "link": "https://ske48.co.jp/schedule/detail/61002"
     },
     {
+      "performanceId": "P2612_204",
+      "category": "メディア",
+      "title": "「SKE48 18th Anniversary Festival 2026　〜これはパフェか、パーフェクトか！？〜」ウォッチパーティー",
+      "date": "2026-12-20",
+      "time": "13:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_19",
+        "member_75",
+        "member_77",
+        "member_78",
+        "member_81",
+        "member_89",
+        "member_106",
+        "member_110"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61126"
+    },
+    {
       "performanceId": "P2612_171",
       "category": "メディア",
       "title": "東海テレビ「競馬BEAT」",
