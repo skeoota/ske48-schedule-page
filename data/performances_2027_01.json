@@ -15,6 +15,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60994"
     },
     {
+      "performanceId": "P2701_27",
+      "category": "メディア",
+      "title": "FM AICHI「DD HIGH SCHOOL☆トライーネ！」",
+      "date": "2027-01-04",
+      "time": "20:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_94"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61074"
+    },
+    {
       "performanceId": "P2701_16",
       "category": "メディア",
       "title": "岐阜放送「SKE48入内嶋涼のHpy！ラジオ」",
@@ -431,8 +444,8 @@
       "category": "イベント",
       "title": "「HAB金沢アイドルフェス Supported by SUNTORY ALL-FREE」",
       "date": "2027-01-10",
-      "time": "",
-      "venue": "本多の森 北電ホール（金沢市石引４丁目１７ − １）",
+      "time": "15:00",
+      "venue": "本多の森 北電ホール（金沢市石引４丁目１７－１）",
       "status": "SCHEDULED",
       "castIds": [
         "member_16",
@@ -520,6 +533,19 @@
         "member_8"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60924"
+    },
+    {
+      "performanceId": "P2701_28",
+      "category": "メディア",
+      "title": "FM AICHI「DD HIGH SCHOOL☆トライーネ！」",
+      "date": "2027-01-11",
+      "time": "20:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_94"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61075"
     },
     {
       "performanceId": "P2701_09",

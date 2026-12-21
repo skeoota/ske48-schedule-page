@@ -2881,6 +2881,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60863"
     },
     {
+      "performanceId": "P2612_205",
+      "category": "メディア",
+      "title": "「ナナフシギ公式YouTubeチャンネル」",
+      "date": "2026-12-21",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_104"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61139"
+    },
+    {
       "performanceId": "P2612_138",
       "category": "公演",
       "title": "チームE「RESET」公演 太田愛恵生誕祭＜18:30開演＞",
@@ -3121,6 +3134,19 @@
         "member_104"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60865"
+    },
+    {
+      "performanceId": "P2612_206",
+      "category": "メディア",
+      "title": "「ENJOY SPORTS BICYCLE」",
+      "date": "2026-12-23",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61130"
     },
     {
       "performanceId": "P2612_161",
@@ -3491,6 +3517,21 @@
       "link": "https://ske48.co.jp/schedule/detail/60735"
     },
     {
+      "performanceId": "P2612_207",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡1+1+1は3じゃないよ！」",
+      "date": "2026-12-26",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_9",
+        "member_78",
+        "member_86"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61133"
+    },
+    {
       "performanceId": "P2612_61",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
@@ -3554,6 +3595,19 @@
         "member_16"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60747"
+    },
+    {
+      "performanceId": "P2612_208",
+      "category": "メディア",
+      "title": "フジテレビ「気になる世界に一歩イン！1DAY PASS」",
+      "date": "2026-12-27",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61135"
     },
     {
       "performanceId": "P2612_200",

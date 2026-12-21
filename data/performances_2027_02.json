@@ -2,6 +2,19 @@
   "yearMonth": "2027-02",
   "performances": [
     {
+      "performanceId": "P2702_04",
+      "category": "イベント",
+      "title": "入内嶋涼1st写真集『さやけき光 -Afterglow-』オンラインサイン会",
+      "date": "2027-02-08",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_23"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61136"
+    },
+    {
       "performanceId": "P2702_01",
       "category": "イベント",
       "title": "TOKAI RADIO VOICE ACT「天国行きのバス」",
