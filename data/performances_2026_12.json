@@ -3023,6 +3023,19 @@
       "link": "https://ske48.co.jp/schedule/detail/60864"
     },
     {
+      "performanceId": "P2612_209",
+      "category": "メディア",
+      "title": "CBCラジオ「ドラ魂キング」",
+      "date": "2026-12-22",
+      "time": "16:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61145"
+    },
+    {
       "performanceId": "P2612_162",
       "category": "公演",
       "title": "チームKⅡ「シアターの女神」公演＜18:30開演＞",
@@ -3762,6 +3775,34 @@
         "member_72"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60938"
+    },
+    {
+      "performanceId": "P2612_210",
+      "category": "メディア",
+      "title": "FM滋賀「MUSIC BREAK」",
+      "date": "2026-12-28",
+      "time": "21:55",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44",
+        "member_78"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61127"
+    },
+    {
+      "performanceId": "P2612_211",
+      "category": "メディア",
+      "title": "FM滋賀「MUSIC BREAK」",
+      "date": "2026-12-29",
+      "time": "19:55",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49",
+        "member_81"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61128"
     },
     {
       "performanceId": "P2612_66",
