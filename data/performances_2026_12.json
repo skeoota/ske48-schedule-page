@@ -3684,6 +3684,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60959"
     },
     {
+      "performanceId": "P2612_212",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-28",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64",
+        "member_99"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61149"
+    },
+    {
       "performanceId": "P2612_164",
       "category": "公演",
       "title": "「可能性こそが未来」公演竹下茉莉花生誕祭＜18:00開演＞",
@@ -3791,6 +3805,20 @@
       "link": "https://ske48.co.jp/schedule/detail/61127"
     },
     {
+      "performanceId": "P2612_213",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-29",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_19",
+        "member_100"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61150"
+    },
+    {
       "performanceId": "P2612_211",
       "category": "メディア",
       "title": "FM滋賀「MUSIC BREAK」",
@@ -3816,6 +3844,20 @@
         "member_2"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60482"
+    },
+    {
+      "performanceId": "P2612_214",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-30",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5",
+        "member_102"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61151"
     },
     {
       "performanceId": "P2612_196",
@@ -3885,6 +3927,20 @@
         "member_26"
       ],
       "link": "https://ske48.co.jp/schedule/detail/58427"
+    },
+    {
+      "performanceId": "P2612_215",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2026-12-31",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13",
+        "member_76"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61152"
     },
     {
       "performanceId": "P2612_169",

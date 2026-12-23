@@ -2,6 +2,34 @@
   "yearMonth": "2027-01",
   "performances": [
     {
+      "performanceId": "P2701_30",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_77",
+        "member_109"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61153"
+    },
+    {
+      "performanceId": "P2701_29",
+      "category": "メディア",
+      "title": "FM AICHI「TAKE ON ENERGY MUSIC 〜 NEW YEAR SPECIAL 2027〜」",
+      "date": "2027-01-01",
+      "time": "18:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5",
+        "member_9"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61175"
+    },
+    {
       "performanceId": "P2701_18",
       "category": "メディア",
       "title": "CBCラジオ「城所杏由音のグランパスタイム」",
@@ -13,6 +41,22 @@
         "member_43"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60994"
+    },
+    {
+      "performanceId": "P2701_31",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48の作戦会議 supported by Pococha」",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_47",
+        "member_67",
+        "member_74",
+        "member_75"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61179"
     },
     {
       "performanceId": "P2701_27",
@@ -520,6 +564,35 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2701_33",
+      "category": "メディア",
+      "title": "NATSLIVE「グイグイちかちゃん横丁」",
+      "date": "2027-01-10",
+      "time": "19:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_19"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60990"
+    },
+    {
+      "performanceId": "P2701_32",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48の作戦会議 supported by Pococha」",
+      "date": "2027-01-10",
+      "time": "19:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_47",
+        "member_67",
+        "member_74",
+        "member_75"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61180"
     },
     {
       "performanceId": "P2701_08",
