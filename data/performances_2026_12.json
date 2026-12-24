@@ -3239,6 +3239,7 @@
       "status": "SCHEDULED",
       "castIds": [
         "member_9",
+        "member_74",
         "member_76",
         "member_86",
         "member_90",
@@ -3250,6 +3251,19 @@
         "member_100"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60866"
+    },
+    {
+      "performanceId": "P2612_216",
+      "category": "メディア",
+      "title": "SKE48 井上瑠夏 SHOWROOM配信",
+      "date": "2026-12-24",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61182"
     },
     {
       "performanceId": "P2612_195",
@@ -3306,6 +3320,7 @@
         "member_13",
         "member_48",
         "member_75",
+        "member_77",
         "member_89",
         "member_101",
         "member_102",

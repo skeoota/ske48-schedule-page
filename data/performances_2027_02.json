@@ -2,9 +2,23 @@
   "yearMonth": "2027-02",
   "performances": [
     {
+      "performanceId": "P2702_06",
+      "category": "イベント",
+      "title": "「令和九年 成田山節分会 追儺豆撒式」",
+      "date": "2027-02-03",
+      "time": "",
+      "venue": "犬山成田山（愛知県犬山市犬山北白山平 5 番地）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_74"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61184"
+    },
+    {
       "performanceId": "P2702_04",
       "category": "イベント",
-      "title": "入内嶋涼1st写真集『さやけき光 -Afterglow-』オンラインサイン会",
+      "title": "入内嶋涼1st写真集『さやけき光 -Aftergrow-』オンラインサイン会",
       "date": "2027-02-08",
       "time": "",
       "venue": "외부 행사장",
@@ -55,7 +69,7 @@
     {
       "performanceId": "P2702_05",
       "category": "イベント",
-      "title": "入内嶋涼1st写真集『さやけき光 -Afterglow-』配信リリース記念特典会",
+      "title": "入内嶋涼1st写真集『さやけき光 -Aftergrow-』配信リリース記念特典会",
       "date": "2027-02-13",
       "time": "",
       "venue": "名古屋・栄　丸善名古屋本店",

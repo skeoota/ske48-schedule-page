@@ -16,6 +16,32 @@
       "link": "https://ske48.co.jp/schedule/detail/61153"
     },
     {
+      "performanceId": "P2701_35",
+      "category": "メディア",
+      "title": "中京テレビ・日本テレビ系「TEAM vs TIME」",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_74"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61140"
+    },
+    {
+      "performanceId": "P2701_36",
+      "category": "メディア",
+      "title": "シーシーエヌ『笠松けいば応援番組　SKE48 太田彩夏の笠馬X』",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61183"
+    },
+    {
       "performanceId": "P2701_29",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON ENERGY MUSIC 〜 NEW YEAR SPECIAL 2027〜」",
@@ -779,6 +805,19 @@
       "status": "SCHEDULED",
       "castIds": [],
       "link": "https://ske48.co.jp/schedule/detail/59387"
+    },
+    {
+      "performanceId": "P2701_34",
+      "category": "イベント",
+      "title": "「あいち航空ミュージアムリニューアルオープン記念イベント」",
+      "date": "2027-01-29",
+      "time": "10:00",
+      "venue": "2 階エントランスホール ②「〜 SKE48 との LOVE あいち・スペシャルコラボ〜」",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61138"
     },
     {
       "performanceId": "P2701_05",
