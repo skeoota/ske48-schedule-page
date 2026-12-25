@@ -3856,7 +3856,8 @@
       "venue": "외부 행사장",
       "status": "SCHEDULED",
       "castIds": [
-        "member_2"
+        "member_2",
+        "member_34"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60482"
     },

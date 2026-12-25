@@ -69,6 +69,71 @@
       "link": "https://ske48.co.jp/schedule/detail/60994"
     },
     {
+      "performanceId": "P2701_43",
+      "category": "メディア",
+      "title": "TOKAI RADIO「NEXTies!」",
+      "date": "2027-01-01",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61274"
+    },
+    {
+      "performanceId": "P2701_44",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48中坂美祐の元祖鯱もなかさかラジオ」",
+      "date": "2027-01-02",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61261"
+    },
+    {
+      "performanceId": "P2701_45",
+      "category": "メディア",
+      "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
+      "date": "2027-01-02",
+      "time": "11:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61220"
+    },
+    {
+      "performanceId": "P2701_46",
+      "category": "メディア",
+      "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
+      "date": "2027-01-02",
+      "time": "24:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61207"
+    },
+    {
+      "performanceId": "P2701_47",
+      "category": "メディア",
+      "title": "TOKAI RADIO「KORE-SUKI! RADIO」",
+      "date": "2027-01-03",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61247"
+    },
+    {
       "performanceId": "P2701_31",
       "category": "メディア",
       "title": "TOKAI RADIO「SKE48の作戦会議 supported by Pococha」",
@@ -201,6 +266,20 @@
       }
     },
     {
+      "performanceId": "P2701_48",
+      "category": "メディア",
+      "title": "K-MIX「Pococha presents SKE48 赤堀君江の『きみのはなし。』」",
+      "date": "2027-01-05",
+      "time": "20:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_34"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61287"
+    },
+    {
       "performanceId": "P2701_20",
       "category": "公演",
       "title": "チームS「ずっと君を探している」公演＜18:30開演＞",
@@ -275,6 +354,19 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2701_49",
+      "category": "メディア",
+      "title": "やしの実FM（エフエム豊橋）「さとかほLAB」",
+      "date": "2027-01-07",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_52"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61234"
     },
     {
       "performanceId": "P2701_21",
@@ -420,6 +512,19 @@
       }
     },
     {
+      "performanceId": "P2701_50",
+      "category": "メディア",
+      "title": "TOKAI RADIO「NEXTies!」",
+      "date": "2027-01-08",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61275"
+    },
+    {
       "performanceId": "P2701_14",
       "category": "イベント",
       "title": "「IBARAKI GAMING DAY 2027」",
@@ -444,6 +549,32 @@
         "member_49"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60813"
+    },
+    {
+      "performanceId": "P2701_52",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48中坂美祐の元祖鯱もなかさかラジオ」",
+      "date": "2027-01-09",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61262"
+    },
+    {
+      "performanceId": "P2701_51",
+      "category": "メディア",
+      "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
+      "date": "2027-01-09",
+      "time": "11:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61221"
     },
     {
       "performanceId": "P2701_23",
@@ -508,6 +639,32 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2701_53",
+      "category": "メディア",
+      "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
+      "date": "2027-01-09",
+      "time": "24:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61208"
+    },
+    {
+      "performanceId": "P2701_54",
+      "category": "メディア",
+      "title": "TOKAI RADIO「KORE-SUKI! RADIO」",
+      "date": "2027-01-10",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61248"
     },
     {
       "performanceId": "P2701_10",
@@ -634,6 +791,59 @@
       "link": "https://ske48.co.jp/schedule/detail/60924"
     },
     {
+      "performanceId": "P2701_37",
+      "category": "公演",
+      "title": "井上瑠夏ソロ公演〜アイドルになれてよかった♡〜＜17:00開演＞",
+      "date": "2027-01-11",
+      "time": "17:00",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_5"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61190",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月25日(金)18:00～1月3日(日)23:59",
+        "lotteryResultPeriod": "2027年1月6日(水)15:00～1月6日(水)23:00",
+        "ticketDisplay": "2027年1月7日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2027年1月7日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=31&stk=2d43f46d0d7c0dd37b8dff9c607209b8"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=32&stk=65eaa897fbc443b531c5493ed4673853"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=33&stk=bb842104114f1b318f4bfe90cd4dc665"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=34&stk=5a5a210b849b78afc8da62e546280332"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=35&stk=75734c55ca54d17b4a6ba6680ae8f1d1"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15855"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
       "performanceId": "P2701_28",
       "category": "メディア",
       "title": "FM AICHI「DD HIGH SCHOOL☆トライーネ！」",
@@ -645,6 +855,298 @@
         "member_94"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61075"
+    },
+    {
+      "performanceId": "P2701_38",
+      "category": "公演",
+      "title": "1月12日（火）チームKⅡ「シアターの女神」公演荒野姫楓生誕祭",
+      "date": "2027-01-12",
+      "time": "",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "また",
+        "member_3",
+        "member_67",
+        "member_5",
+        "member_82",
+        "member_48",
+        "member_93",
+        "member_8",
+        "member_95",
+        "member_86",
+        "member_97",
+        "member_52",
+        "一律￥4",
+        "000",
+        "別途",
+        "枚がかかります。",
+        "当落発表",
+        "feature",
+        "応募者",
+        "応募は1回のみ",
+        "応募方法",
+        "同伴者氏名",
+        "代表者",
+        "同伴者生年月日",
+        "login"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61191",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月25日(金)18:00～1月3日(日)23:59",
+        "lotteryResultPeriod": "2027年1月6日(水)15:00～1月6日(水)23:00",
+        "ticketDisplay": "2027年1月7日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2027年1月7日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠(生誕祭確約枠)」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=36&stk=f3df6966855ccd050fcf60d1b1616ca1"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=37&stk=ca46d052fae04719959c62d80126b369"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=38&stk=8611d74a8eeafdb66a953dd2cc8ff6c2"
+          },
+          {
+            "name": "[100発100中/98中権利枠(生誕祭確約枠)] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=39&stk=57c304a0829ba3205f0f3b576eed3abd"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=40&stk=0e924dbb669d8ee5fab2bc6c9928c2ca"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15855"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
+      "performanceId": "P2701_55",
+      "category": "メディア",
+      "title": "K-MIX「Pococha presents SKE48 赤堀君江の『きみのはなし。』」",
+      "date": "2027-01-12",
+      "time": "20:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61288"
+    },
+    {
+      "performanceId": "P2701_39",
+      "category": "公演",
+      "title": "2027年二十歳のつどい劇場イベント＜19:00開演＞",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_79",
+        "member_102",
+        "member_109",
+        "member_47"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61192",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月25日(金)18:00～1月3日(日)23:59",
+        "lotteryResultPeriod": "2027年1月6日(水)15:00～1月6日(水)23:00",
+        "ticketDisplay": "2027年1月7日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2027年1月7日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=41&stk=5f55cb1698f11f1b2efebca551de12ca"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=42&stk=adca07c5eed4ba5744f9a327f56b8acf"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=43&stk=5bf547eb0af1c4a1fe71efde04a6b489"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=44&stk=9cb69eae343ae7f67db12a28f4ea7a24"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=45&stk=cd4f2b2f4fe140226aab1b255305e988"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15855"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
+      "performanceId": "P2701_56",
+      "category": "メディア",
+      "title": "やしの実FM（エフエム豊橋）「さとかほLAB」",
+      "date": "2027-01-14",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_52"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61235"
+    },
+    {
+      "performanceId": "P2701_40",
+      "category": "公演",
+      "title": "TOKAI RADIO 公開収録「SKE48の作戦会議～第四回～」公開収録＜19:00開演＞",
+      "date": "2027-01-14",
+      "time": "19:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_67",
+        "member_75",
+        "member_47",
+        "member_74"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61206",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月25日(金)18:00～1月3日(日)23:59",
+        "lotteryResultPeriod": "2027年1月6日(水)15:00～1月6日(水)23:00",
+        "ticketDisplay": "2027年1月7日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2027年1月7日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※チケット料金は 2,000円 となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=46&stk=f9e6ef078222935358754cf729d379a7"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=47&stk=cabf6d0b7089d191cf52bf3774464c9e"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=48&stk=3d6a989a794642fa4db366cf43d1b8d4"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=49&stk=85e3cfc0b1fac45344a776b52fefe449"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=50&stk=018f2dfdb9349b939699bbcd01e9bb28"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15855"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
+      "performanceId": "P2701_41",
+      "category": "公演",
+      "title": "チームE「RESET」公演 鈴木愛菜生誕祭＜18:30開演＞",
+      "date": "2027-01-15",
+      "time": "18:30",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_44",
+        "member_47",
+        "member_26",
+        "member_92",
+        "member_74",
+        "member_85",
+        "member_34",
+        "member_13",
+        "member_72",
+        "member_89",
+        "member_78"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61233",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月25日(金)18:00～1月3日(日)23:59",
+        "lotteryResultPeriod": "2027年1月6日(水)15:00～1月6日(水)23:00",
+        "ticketDisplay": "2027年1月7日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2027年1月7日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠(生誕祭確約枠)」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=51&stk=d1a62a137f9d1ac416b8b2e6f46ac319"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=52&stk=b16e381443108dd1bccc8ae21bc2ec07"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=53&stk=e52310f5b21566d8234864c493eea3fe"
+          },
+          {
+            "name": "[100発100中/98中権利枠(生誕祭確約枠)] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=54&stk=f24a893488b951feeac2aad12b78a87c"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=55&stk=0fbac7f914bc994592a2931689678630"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15855"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
+      "performanceId": "P2701_57",
+      "category": "メディア",
+      "title": "TOKAI RADIO「NEXTies!」",
+      "date": "2027-01-15",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61276"
     },
     {
       "performanceId": "P2701_09",
@@ -679,6 +1181,109 @@
         "member_50"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61115"
+    },
+    {
+      "performanceId": "P2701_58",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48中坂美祐の元祖鯱もなかさかラジオ」",
+      "date": "2027-01-16",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61263"
+    },
+    {
+      "performanceId": "P2701_59",
+      "category": "メディア",
+      "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
+      "date": "2027-01-16",
+      "time": "11:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61222"
+    },
+    {
+      "performanceId": "P2701_42",
+      "category": "公演",
+      "title": "「制服の芽」公演＜17:00開演＞",
+      "date": "2027-01-16",
+      "time": "17:00",
+      "venue": "SKE48劇場",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_76",
+        "member_67",
+        "member_82",
+        "member_48",
+        "member_93",
+        "member_94",
+        "member_86",
+        "member_19",
+        "member_104",
+        "member_92",
+        "member_13",
+        "member_72"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61246",
+      "ticketInfo": {
+        "applicationPeriod": "2026年12月25日(金)18:00～1月3日(日)23:59",
+        "lotteryResultPeriod": "2027年1月6日(水)15:00～1月6日(水)23:00",
+        "ticketDisplay": "2027年1月7日(木)18:00 ※座席表示は後日となります",
+        "tradePeriod": "2027年1月7日(木)18:00～公演当日11:59",
+        "notes": "応募枠は「ファンクラブ枠」「12周年特別枠」「SKE48 Mobile会員枠」「100発100中/98中権利枠」「一般枠・一般ペア枠」となります。 ※出演メンバーは急遽変更となる場合がございます。 また、今後の状況によっては公演が中止となる可能性もございますのでご了承ください。 ※女性ペア枠にてお申込みご希望の方は劇場メールフォームよりご申請ください。劇場メールフォームとチケプラ重複でのご応募はお控えください。 ※各先行、応募の際はSKE48 オフィシャルサイトより注意事項をご確認頂き、同意した方のみお申し込みください。 ※開演時間等の変更の可能性もございますので、ご了承の程お願い申し上げます。",
+        "applyLinks": [
+          {
+            "name": "[ファンクラブ枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=56&stk=399e03307c7b54e531789b99c661d812"
+          },
+          {
+            "name": "[12周年特別枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=57&stk=3cba40087707237892e8af3c1a31083f"
+          },
+          {
+            "name": "[SKE48 Mobile会員枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=58&stk=73967e5505f0b17cc3b25a37c9838a61"
+          },
+          {
+            "name": "[100発100中/98中権利枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=59&stk=b2065bd3a67db659f8155822f6e37dd9"
+          },
+          {
+            "name": "[一般枠・一般ペア枠] 申し込む",
+            "url": "https://tixplus.jp/ticket/order/login.php?tour=15855&precede=60&stk=190971e231e1eaf3f014eecf968fab3c"
+          }
+        ],
+        "otherLinks": [
+          {
+            "name": "申込確認はこちら",
+            "url": "https://tixplus.jp/login/"
+          },
+          {
+            "name": "チケットトレードはこちら",
+            "url": "https://trade.tixplus.jp/artists/tour/15855"
+          }
+        ],
+        "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
+      }
+    },
+    {
+      "performanceId": "P2701_60",
+      "category": "メディア",
+      "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
+      "date": "2027-01-16",
+      "time": "24:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61209"
     },
     {
       "performanceId": "P2701_01",
@@ -746,6 +1351,45 @@
       "link": "https://ske48.co.jp/schedule/detail/61076"
     },
     {
+      "performanceId": "P2701_61",
+      "category": "メディア",
+      "title": "TOKAI RADIO「KORE-SUKI! RADIO」",
+      "date": "2027-01-17",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61249"
+    },
+    {
+      "performanceId": "P2701_62",
+      "category": "メディア",
+      "title": "K-MIX「Pococha presents SKE48 赤堀君江の『きみのはなし。』」",
+      "date": "2027-01-19",
+      "time": "20:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61289"
+    },
+    {
+      "performanceId": "P2701_63",
+      "category": "メディア",
+      "title": "やしの実FM（エフエム豊橋）「さとかほLAB」",
+      "date": "2027-01-21",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_52"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61236"
+    },
+    {
       "performanceId": "P2701_02",
       "category": "イベント",
       "title": "STU48の7ならべ×SKE48の大富豪はおわらない！第3回STU48&SKE48合同ライブ",
@@ -785,6 +1429,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61015"
     },
     {
+      "performanceId": "P2701_64",
+      "category": "メディア",
+      "title": "TOKAI RADIO「NEXTies!」",
+      "date": "2027-01-22",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61277"
+    },
+    {
       "performanceId": "P2701_03",
       "category": "イベント",
       "title": "SKE48 37thシングル｢ため息未来｣（劇場盤）現地でトーク会・握手会 @AICHI SKY EXPO",
@@ -796,6 +1453,45 @@
       "link": "https://ske48.co.jp/schedule/detail/59386"
     },
     {
+      "performanceId": "P2701_65",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48中坂美祐の元祖鯱もなかさかラジオ」",
+      "date": "2027-01-23",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61264"
+    },
+    {
+      "performanceId": "P2701_66",
+      "category": "メディア",
+      "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
+      "date": "2027-01-23",
+      "time": "11:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61223"
+    },
+    {
+      "performanceId": "P2701_67",
+      "category": "メディア",
+      "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
+      "date": "2027-01-23",
+      "time": "24:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61210"
+    },
+    {
       "performanceId": "P2701_04",
       "category": "イベント",
       "title": "SKE48 37thシングル｢ため息未来｣（劇場盤）現地でトーク会・握手会 @AICHI SKY EXPO",
@@ -805,6 +1501,45 @@
       "status": "SCHEDULED",
       "castIds": [],
       "link": "https://ske48.co.jp/schedule/detail/59387"
+    },
+    {
+      "performanceId": "P2701_68",
+      "category": "メディア",
+      "title": "TOKAI RADIO「KORE-SUKI! RADIO」",
+      "date": "2027-01-24",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61250"
+    },
+    {
+      "performanceId": "P2701_69",
+      "category": "メディア",
+      "title": "K-MIX「Pococha presents SKE48 赤堀君江の『きみのはなし。』」",
+      "date": "2027-01-26",
+      "time": "20:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61290"
+    },
+    {
+      "performanceId": "P2701_70",
+      "category": "メディア",
+      "title": "やしの実FM（エフエム豊橋）「さとかほLAB」",
+      "date": "2027-01-28",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_52"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61237"
     },
     {
       "performanceId": "P2701_34",
@@ -820,6 +1555,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61138"
     },
     {
+      "performanceId": "P2701_71",
+      "category": "メディア",
+      "title": "TOKAI RADIO「NEXTies!」",
+      "date": "2027-01-29",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61278"
+    },
+    {
       "performanceId": "P2701_05",
       "category": "イベント",
       "title": "SKE48 37thシングル｢ため息未来｣（劇場盤）現地でトーク会・握手会 @幕張メッセ",
@@ -831,6 +1579,45 @@
       "link": "https://ske48.co.jp/schedule/detail/59388"
     },
     {
+      "performanceId": "P2701_73",
+      "category": "メディア",
+      "title": "CBCラジオ「SKE48中坂美祐の元祖鯱もなかさかラジオ」",
+      "date": "2027-01-30",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61265"
+    },
+    {
+      "performanceId": "P2701_74",
+      "category": "メディア",
+      "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
+      "date": "2027-01-30",
+      "time": "11:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61224"
+    },
+    {
+      "performanceId": "P2701_72",
+      "category": "メディア",
+      "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
+      "date": "2027-01-30",
+      "time": "24:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61211"
+    },
+    {
       "performanceId": "P2701_06",
       "category": "イベント",
       "title": "SKE48 37thシングル｢ため息未来｣（劇場盤）現地でトーク会・握手会 @幕張メッセ",
@@ -840,6 +1627,19 @@
       "status": "SCHEDULED",
       "castIds": [],
       "link": "https://ske48.co.jp/schedule/detail/59389"
+    },
+    {
+      "performanceId": "P2701_75",
+      "category": "メディア",
+      "title": "TOKAI RADIO「KORE-SUKI! RADIO」",
+      "date": "2027-01-31",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61251"
     }
   ]
 }
