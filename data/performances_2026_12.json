@@ -3560,6 +3560,24 @@
       "link": "https://ske48.co.jp/schedule/detail/61133"
     },
     {
+      "performanceId": "P2612_217",
+      "category": "メディア",
+      "title": "「東スポ競馬」",
+      "date": "2026-12-26",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16",
+        "member_44",
+        "member_47",
+        "member_64",
+        "member_72",
+        "member_77"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61315"
+    },
+    {
       "performanceId": "P2612_61",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
