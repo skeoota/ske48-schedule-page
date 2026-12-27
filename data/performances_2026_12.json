@@ -3656,6 +3656,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61135"
     },
     {
+      "performanceId": "P2612_218",
+      "category": "メディア",
+      "title": "SKE48 高村紗弥 SHOWROOM配信",
+      "date": "2026-12-27",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_88"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61186"
+    },
+    {
       "performanceId": "P2612_200",
       "category": "メディア",
       "title": "TOKAI RADIO「SKE48の作戦会議 supported by Pococha」",
