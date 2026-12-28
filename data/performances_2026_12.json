@@ -3266,6 +3266,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61182"
     },
     {
+      "performanceId": "P2612_219",
+      "category": "メディア",
+      "title": "「中日スポーツ」ボートレース予想サイト 【なっきぃのラッキーレーサー】",
+      "date": "2026-12-24",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61332"
+    },
+    {
       "performanceId": "P2612_195",
       "category": "メディア",
       "title": "RKBラジオ「RADIBANG!ラジ絆」",
@@ -3744,6 +3757,33 @@
       "link": "https://ske48.co.jp/schedule/detail/61149"
     },
     {
+      "performanceId": "P2612_221",
+      "category": "メディア",
+      "title": "「Walkerplus」",
+      "date": "2026-12-28",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_23"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61328"
+    },
+    {
+      "performanceId": "P2612_220",
+      "category": "メディア",
+      "title": "川崎市「二十歳を祝うつどい」公式YouTubeチャンネル",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_23",
+        "member_50"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61321"
+    },
+    {
       "performanceId": "P2612_164",
       "category": "公演",
       "title": "「可能性こそが未来」公演竹下茉莉花生誕祭＜18:00開演＞",
@@ -3754,12 +3794,12 @@
       "castIds": [
         "member_81",
         "member_99",
+        "member_82",
         "member_93",
         "member_94",
         "member_100",
         "member_104",
         "member_85",
-        "member_106",
         "member_108",
         "member_109",
         "member_102",

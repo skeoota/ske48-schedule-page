@@ -110,6 +110,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61134"
     },
     {
+      "performanceId": "P2701_77",
+      "category": "メディア",
+      "title": "「東京スポーツ」発売",
+      "date": "2027-01-02",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61193"
+    },
+    {
       "performanceId": "P2701_45",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
@@ -202,6 +215,19 @@
         "member_19"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61011"
+    },
+    {
+      "performanceId": "P2701_78",
+      "category": "メディア",
+      "title": "佐賀競馬公式YouTube「てっちゃんのSAGAリベンジャーズ」",
+      "date": "2027-01-05",
+      "time": "16:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61329"
     },
     {
       "performanceId": "P2701_12",
@@ -579,6 +605,45 @@
       "link": "https://ske48.co.jp/schedule/detail/61262"
     },
     {
+      "performanceId": "P2701_79",
+      "category": "メディア",
+      "title": "「東京スポーツ」発売",
+      "date": "2027-01-09",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61194"
+    },
+    {
+      "performanceId": "P2701_85",
+      "category": "誕生日",
+      "title": "鈴木愛菜誕生日",
+      "date": "2027-01-09",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_34"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61323"
+    },
+    {
+      "performanceId": "P2701_86",
+      "category": "誕生日",
+      "title": "荒野姫楓誕生日",
+      "date": "2027-01-09",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61322"
+    },
+    {
       "performanceId": "P2701_51",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
@@ -791,6 +856,22 @@
         "member_75"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61180"
+    },
+    {
+      "performanceId": "P2701_80",
+      "category": "メディア",
+      "title": "テレビ愛知「SKE48 真夜中のウナギたち」",
+      "date": "2027-01-10",
+      "time": "24:50",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_4",
+        "member_5",
+        "member_9",
+        "member_82"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61309"
     },
     {
       "performanceId": "P2701_08",
@@ -1211,6 +1292,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61263"
     },
     {
+      "performanceId": "P2701_81",
+      "category": "メディア",
+      "title": "「東京スポーツ」発売",
+      "date": "2027-01-16",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61195"
+    },
+    {
       "performanceId": "P2701_59",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
@@ -1405,6 +1499,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61236"
     },
     {
+      "performanceId": "P2701_87",
+      "category": "誕生日",
+      "title": "赤堀君江誕生日",
+      "date": "2027-01-21",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61324"
+    },
+    {
       "performanceId": "P2701_02",
       "category": "イベント",
       "title": "STU48の7ならべ×SKE48の大富豪はおわらない！第3回STU48&SKE48合同ライブ",
@@ -1481,6 +1588,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61264"
     },
     {
+      "performanceId": "P2701_82",
+      "category": "メディア",
+      "title": "「東京スポーツ」発売",
+      "date": "2027-01-23",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61196"
+    },
+    {
       "performanceId": "P2701_66",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
@@ -1529,6 +1649,35 @@
         "member_16"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61250"
+    },
+    {
+      "performanceId": "P2701_88",
+      "category": "誕生日",
+      "title": "北川愛乃誕生日",
+      "date": "2027-01-24",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_8"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61325"
+    },
+    {
+      "performanceId": "P2701_83",
+      "category": "メディア",
+      "title": "テレビ愛知「SKE48 真夜中のウナギたち」",
+      "date": "2027-01-24",
+      "time": "24:50",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_4",
+        "member_5",
+        "member_9",
+        "member_82"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61310"
     },
     {
       "performanceId": "P2701_69",
@@ -1607,6 +1756,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61265"
     },
     {
+      "performanceId": "P2701_84",
+      "category": "メディア",
+      "title": "「東京スポーツ」発売",
+      "date": "2027-01-30",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61197"
+    },
+    {
       "performanceId": "P2701_74",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON presents 鎌田菜月のTAKE A RIDE」",
@@ -1655,6 +1817,19 @@
         "member_16"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61251"
+    },
+    {
+      "performanceId": "P2701_89",
+      "category": "誕生日",
+      "title": "河村優愛誕生日",
+      "date": "2027-01-31",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61326"
     }
   ]
 }
