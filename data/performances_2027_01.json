@@ -397,6 +397,20 @@
       }
     },
     {
+      "performanceId": "P2701_90",
+      "category": "メディア",
+      "title": "響ラジオステーション「SKE48 二次元同好会 好きが高じて暴走してしまうこともあるかもしれません！」",
+      "date": "2027-01-06",
+      "time": "12:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_9"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61336"
+    },
+    {
       "performanceId": "P2701_49",
       "category": "メディア",
       "title": "やしの実FM（エフエム豊橋）「さとかほLAB」",
@@ -1484,6 +1498,20 @@
         "member_2"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61289"
+    },
+    {
+      "performanceId": "P2701_91",
+      "category": "メディア",
+      "title": "響ラジオステーション「SKE48 二次元同好会 好きが高じて暴走してしまうこともあるかもしれません！」",
+      "date": "2027-01-20",
+      "time": "12:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_9"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61337"
     },
     {
       "performanceId": "P2701_63",

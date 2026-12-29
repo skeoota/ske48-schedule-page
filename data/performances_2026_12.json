@@ -3905,6 +3905,33 @@
       "link": "https://ske48.co.jp/schedule/detail/61150"
     },
     {
+      "performanceId": "P2612_222",
+      "category": "メディア",
+      "title": "「中京スポーツ」",
+      "date": "2026-12-29",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61340"
+    },
+    {
+      "performanceId": "P2612_223",
+      "category": "メディア",
+      "title": "「Forty-Eight Times」（AKB48新聞電子版）",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_96",
+        "member_97"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61341"
+    },
+    {
       "performanceId": "P2612_211",
       "category": "メディア",
       "title": "FM滋賀「MUSIC BREAK」",
@@ -3960,6 +3987,40 @@
         "member_102"
       ],
       "link": "https://ske48.co.jp/schedule/detail/60432"
+    },
+    {
+      "performanceId": "P2612_224",
+      "category": "メディア",
+      "title": "「Forty-Eight Times」（AKB48新聞電子版）",
+      "date": "2026-12-30",
+      "time": "18:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_96",
+        "member_97"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61342"
+    },
+    {
+      "performanceId": "P2612_225",
+      "category": "メディア",
+      "title": "ニコニコチャンネル「SKE48非公式ちゃんねる」",
+      "date": "2026-12-30",
+      "time": "20:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_43",
+        "member_64",
+        "member_75",
+        "member_85",
+        "member_86",
+        "member_90",
+        "member_101",
+        "member_109"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61343"
     },
     {
       "performanceId": "P2612_189",

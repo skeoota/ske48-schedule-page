@@ -16,6 +16,20 @@
       "link": "https://ske48.co.jp/schedule/detail/61184"
     },
     {
+      "performanceId": "P2702_07",
+      "category": "メディア",
+      "title": "響ラジオステーション「SKE48 二次元同好会 好きが高じて暴走してしまうこともあるかもしれません！」",
+      "date": "2027-02-03",
+      "time": "12:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_9"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61338"
+    },
+    {
       "performanceId": "P2702_04",
       "category": "イベント",
       "title": "入内嶋涼1st写真集『さやけき光 -Aftergrow-』オンラインサイン会",
@@ -97,6 +111,20 @@
         "member_89"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61079"
+    },
+    {
+      "performanceId": "P2702_08",
+      "category": "メディア",
+      "title": "響ラジオステーション「SKE48 二次元同好会 好きが高じて暴走してしまうこともあるかもしれません！」",
+      "date": "2027-02-17",
+      "time": "12:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_9"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61339"
     }
   ]
 }
