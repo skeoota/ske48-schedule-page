@@ -567,6 +567,19 @@
       }
     },
     {
+      "performanceId": "P2701_92",
+      "category": "イベント",
+      "title": "笠松競馬場 『第４回　笠松若駒杯（Ｐ）』開催日",
+      "date": "2027-01-08",
+      "time": "",
+      "venue": "笠松競馬場（岐阜県羽島郡笠松町若葉町１２）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61345"
+    },
+    {
       "performanceId": "P2701_50",
       "category": "メディア",
       "title": "TOKAI RADIO「NEXTies!」",
@@ -1124,6 +1137,19 @@
         "member_52"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61235"
+    },
+    {
+      "performanceId": "P2701_93",
+      "category": "メディア",
+      "title": "TCK公式YouTube「ウマきゅん」",
+      "date": "2027-01-14",
+      "time": "13:50",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_48"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61346"
     },
     {
       "performanceId": "P2701_40",
