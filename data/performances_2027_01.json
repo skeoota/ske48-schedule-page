@@ -42,6 +42,22 @@
       "link": "https://ske48.co.jp/schedule/detail/61183"
     },
     {
+      "performanceId": "P2701_94",
+      "category": "メディア",
+      "title": "ZIP-FM「FAIR NEXT INNOVATION  ICONIC MOMENTS」",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64",
+        "member_81",
+        "member_94",
+        "member_97"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61348"
+    },
+    {
       "performanceId": "P2701_29",
       "category": "メディア",
       "title": "FM AICHI「TAKE ON ENERGY MUSIC 〜 NEW YEAR SPECIAL 2027〜」",
@@ -136,6 +152,22 @@
       "link": "https://ske48.co.jp/schedule/detail/61220"
     },
     {
+      "performanceId": "P2701_95",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2027-01-02",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_67",
+        "member_78",
+        "member_93"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61364"
+    },
+    {
       "performanceId": "P2701_46",
       "category": "メディア",
       "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
@@ -189,6 +221,22 @@
         "member_94"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61074"
+    },
+    {
+      "performanceId": "P2701_96",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2027-01-04",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_67",
+        "member_78",
+        "member_93"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61359"
     },
     {
       "performanceId": "P2701_16",
@@ -748,6 +796,21 @@
       }
     },
     {
+      "performanceId": "P2701_97",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2027-01-09",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_67",
+        "member_75"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61365"
+    },
+    {
       "performanceId": "P2701_53",
       "category": "メディア",
       "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
@@ -978,6 +1041,22 @@
         "member_94"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61075"
+    },
+    {
+      "performanceId": "P2701_98",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2027-01-11",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_5",
+        "member_19",
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61360"
     },
     {
       "performanceId": "P2701_38",
@@ -1422,6 +1501,22 @@
       }
     },
     {
+      "performanceId": "P2701_99",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2027-01-16",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13",
+        "member_50",
+        "member_67",
+        "member_74"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61366"
+    },
+    {
       "performanceId": "P2701_60",
       "category": "メディア",
       "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
@@ -1511,6 +1606,22 @@
         "member_16"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61249"
+    },
+    {
+      "performanceId": "P2701_100",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2027-01-18",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_5",
+        "member_19",
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61361"
     },
     {
       "performanceId": "P2701_62",
@@ -1668,6 +1779,22 @@
       "link": "https://ske48.co.jp/schedule/detail/61223"
     },
     {
+      "performanceId": "P2701_101",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2027-01-23",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13",
+        "member_50",
+        "member_67",
+        "member_74"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61367"
+    },
+    {
       "performanceId": "P2701_67",
       "category": "メディア",
       "title": "サンテレビ「バキバキ☆ビート！Ⅱ」",
@@ -1732,6 +1859,22 @@
         "member_82"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61310"
+    },
+    {
+      "performanceId": "P2701_102",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2027-01-25",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_5",
+        "member_19",
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61362"
     },
     {
       "performanceId": "P2701_69",
@@ -1834,6 +1977,22 @@
         "member_48"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61224"
+    },
+    {
+      "performanceId": "P2701_103",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2027-01-30",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13",
+        "member_50",
+        "member_67",
+        "member_74"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61368"
     },
     {
       "performanceId": "P2701_72",

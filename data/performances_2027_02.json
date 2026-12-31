@@ -2,6 +2,21 @@
   "yearMonth": "2027-02",
   "performances": [
     {
+      "performanceId": "P2702_09",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48の岐阜県だって地元ですっ！」",
+      "date": "2027-02-01",
+      "time": "21:00",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_2",
+        "member_19",
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61363"
+    },
+    {
       "performanceId": "P2702_06",
       "category": "イベント",
       "title": "「令和九年 成田山節分会 追儺豆撒式」",
@@ -28,6 +43,22 @@
         "member_9"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61338"
+    },
+    {
+      "performanceId": "P2702_10",
+      "category": "メディア",
+      "title": "岐阜放送「SKE48のひだまりハートカフェ」",
+      "date": "2027-02-06",
+      "time": "17:30",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_13",
+        "member_50",
+        "member_67",
+        "member_74"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61369"
     },
     {
       "performanceId": "P2702_04",
