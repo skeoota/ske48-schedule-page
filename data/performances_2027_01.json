@@ -210,6 +210,20 @@
       "link": "https://ske48.co.jp/schedule/detail/61179"
     },
     {
+      "performanceId": "P2701_104",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-04",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_3",
+        "member_82"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61154"
+    },
+    {
       "performanceId": "P2701_27",
       "category": "メディア",
       "title": "FM AICHI「DD HIGH SCHOOL☆トライーネ！」",
@@ -250,6 +264,20 @@
         "member_23"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61044"
+    },
+    {
+      "performanceId": "P2701_105",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-05",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_86",
+        "member_91"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61155"
     },
     {
       "performanceId": "P2701_11",
@@ -445,6 +473,20 @@
       }
     },
     {
+      "performanceId": "P2701_106",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-06",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_9",
+        "member_95"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61156"
+    },
+    {
       "performanceId": "P2701_90",
       "category": "メディア",
       "title": "響ラジオステーション「SKE48 二次元同好会 好きが高じて暴走してしまうこともあるかもしれません！」",
@@ -470,6 +512,20 @@
         "member_52"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61234"
+    },
+    {
+      "performanceId": "P2701_107",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-07",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_96",
+        "member_99"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61157"
     },
     {
       "performanceId": "P2701_21",
@@ -626,6 +682,20 @@
         "member_26"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61345"
+    },
+    {
+      "performanceId": "P2701_108",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-08",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_47",
+        "member_92"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61158"
     },
     {
       "performanceId": "P2701_50",
@@ -977,6 +1047,20 @@
       "link": "https://ske48.co.jp/schedule/detail/60924"
     },
     {
+      "performanceId": "P2701_109",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-11",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26",
+        "member_95"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61159"
+    },
+    {
       "performanceId": "P2701_37",
       "category": "公演",
       "title": "井上瑠夏ソロ公演〜アイドルになれてよかった♡〜＜17:00開演＞",
@@ -1136,6 +1220,20 @@
       }
     },
     {
+      "performanceId": "P2701_110",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-12",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_8",
+        "member_106"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61160"
+    },
+    {
       "performanceId": "P2701_55",
       "category": "メディア",
       "title": "K-MIX「Pococha presents SKE48 赤堀君江の『きみのはなし。』」",
@@ -1147,6 +1245,20 @@
         "member_2"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61288"
+    },
+    {
+      "performanceId": "P2701_111",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-13",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_19",
+        "member_82"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61161"
     },
     {
       "performanceId": "P2701_39",
@@ -1218,6 +1330,20 @@
       "link": "https://ske48.co.jp/schedule/detail/61235"
     },
     {
+      "performanceId": "P2701_112",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-14",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_97",
+        "member_108"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61162"
+    },
+    {
       "performanceId": "P2701_93",
       "category": "メディア",
       "title": "TCK公式YouTube「ウマきゅん」",
@@ -1285,6 +1411,20 @@
         ],
         "tixplusUrl": "https://tixplus.jp/feature/ske48_theater_ticket/"
       }
+    },
+    {
+      "performanceId": "P2701_113",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡１+１は2じゃないよ！」",
+      "date": "2027-01-15",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_64",
+        "member_78"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61163"
     },
     {
       "performanceId": "P2701_41",

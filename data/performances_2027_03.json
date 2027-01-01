@@ -1,0 +1,40 @@
+{
+  "yearMonth": "2027-03",
+  "performances": [
+    {
+      "performanceId": "P2703_01",
+      "category": "イベント",
+      "title": "SKE48 ミミフィーユ 3rdライブ「絶品」",
+      "date": "2027-03-03",
+      "time": "",
+      "venue": "COMTEC PORTBASE 〒 455-0017 愛知県名古屋市港区金川町 3 番 5 号",
+      "status": "SCHEDULED",
+      "castIds": [],
+      "link": "https://ske48.co.jp/schedule/detail/61004"
+    },
+    {
+      "performanceId": "P2703_02",
+      "category": "イベント",
+      "title": "「IDOL COLLECTION FESTIVAL supported by UP-T」",
+      "date": "2027-03-22",
+      "time": "",
+      "venue": "なんば Hatch （〒 556-0017 大阪市浪速区湊町 1 丁目 3-1 ）",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_16",
+        "member_23",
+        "member_26",
+        "member_43",
+        "member_44",
+        "member_49",
+        "member_52",
+        "member_64",
+        "member_74",
+        "member_78",
+        "member_81",
+        "member_85"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/60887"
+    }
+  ]
+}
