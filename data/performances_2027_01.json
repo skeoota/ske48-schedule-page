@@ -194,6 +194,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61247"
     },
     {
+      "performanceId": "P2701_114",
+      "category": "メディア",
+      "title": "「東京スポーツ」発売",
+      "date": "2027-01-03",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_49"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61374"
+    },
+    {
       "performanceId": "P2701_31",
       "category": "メディア",
       "title": "TOKAI RADIO「SKE48の作戦会議 supported by Pococha」",
@@ -501,6 +514,19 @@
       "link": "https://ske48.co.jp/schedule/detail/61336"
     },
     {
+      "performanceId": "P2701_115",
+      "category": "メディア",
+      "title": "浦和競馬場公式YouTube「トワイライトーク」",
+      "date": "2027-01-06",
+      "time": "14:25",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_26"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61080"
+    },
+    {
       "performanceId": "P2701_49",
       "category": "メディア",
       "title": "やしの実FM（エフエム豊橋）「さとかほLAB」",
@@ -698,6 +724,20 @@
       "link": "https://ske48.co.jp/schedule/detail/61158"
     },
     {
+      "performanceId": "P2701_116",
+      "category": "メディア",
+      "title": "ZIP-FM「FAIR NEXT INNOVATION  ICONIC MOMENTS」",
+      "date": "2027-01-08",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_75",
+        "member_78"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61349"
+    },
+    {
       "performanceId": "P2701_50",
       "category": "メディア",
       "title": "TOKAI RADIO「NEXTies!」",
@@ -787,6 +827,21 @@
         "member_3"
       ],
       "link": "https://ske48.co.jp/schedule/detail/61322"
+    },
+    {
+      "performanceId": "P2701_117",
+      "category": "メディア",
+      "title": "TOKAI RADIO「SKE48♡1+1+1は3じゃないよ！」",
+      "date": "2027-01-09",
+      "time": "",
+      "venue": "외부 행사장",
+      "status": "SCHEDULED",
+      "castIds": [
+        "member_44",
+        "member_86",
+        "member_95"
+      ],
+      "link": "https://ske48.co.jp/schedule/detail/61316"
     },
     {
       "performanceId": "P2701_51",
